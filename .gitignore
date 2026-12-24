@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.part
+.DS_Store
+Downloads/
+jobs/
+previews/
+*.xpi
